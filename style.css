@@ -1138,3 +1138,31 @@ img { max-width: 100%; }
   .reveal { opacity: 1; transform: none; }
   .glow { display: none; }
 }
+
+/* ===== CENTERED TITLE WITH LOCK SYMBOL ===== */
+.center-lock-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  margin: 0 auto 22px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.center-lock-title .lock-ico {
+  font-size: 15px;
+  line-height: 1;
+}
+
